@@ -11,7 +11,7 @@ import { logger } from "../utils/logger";
 // ============================================================================
 
 const GROQ_CONFIG = {
-  model: "llama-3.3-70b-versatile",
+  model: "openai/gpt-oss-120b",
   temperature: 0.65,
   maxTokens: 240,
   topP: 0.9,
